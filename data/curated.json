@@ -10,6 +10,20 @@
     ]
   },
   {
+    "name": "sleepcycle",
+    "url": "https://github.com/dinhanhtu/sleepcycle",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "blurb": "Plan bedtimes and wake-up times in 90-minute sleep cycles. A Python terminal UI, an offline-capable web app, and an Android app with a home-screen widget.",
+    "extra": [
+      {
+        "label": "Web app",
+        "url": "https://sleep.ninosh.us"
+      }
+    ]
+  },
+  {
     "name": "em-pi",
     "blurb": "Spec-driven development skills for the Pi coding agent: intake, clarify, specify, plan, tasks, implement and review as one gated pipeline."
   },
