@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync, cpSync } from "node:fs";
 
 const repos = JSON.parse(readFileSync("data/repos.json", "utf8"));
 const curated = JSON.parse(readFileSync("data/curated.json", "utf8"));
@@ -18,8 +18,14 @@ const links = (r) =>
     .map((l) => `<a href="${esc(l.url)}">${esc(l.label)}</a>`)
     .join("");
 
+const media = (m) =>
+  m
+    ? `
+        <video class="demo" src="${esc(m.src)}" poster="${esc(m.poster)}" aria-label="${esc(m.alt)}" autoplay loop muted playsinline preload="metadata"></video>`
+    : "";
+
 const card = (r) => `
-      <article class="card">
+      <article class="card">${media(r.media)}
         <h3><a href="${esc(r.url)}">${esc(r.name)}</a></h3>
         <p>${esc(r.blurb)}</p>
         <footer><span class="lang">${esc(r.primaryLanguage?.name ?? "")}</span><span class="links">${links(r)}</span></footer>
@@ -81,3 +87,4 @@ ${others.length ? `
 mkdirSync("dist", { recursive: true });
 writeFileSync("dist/index.html", html);
 for (const f of ["style.css", "dots.js", "favicon.svg"]) copyFileSync(`src/${f}`, `dist/${f}`);
+cpSync("src/media", "dist/media", { recursive: true });

@@ -31,7 +31,15 @@
     if (!reduce.matches) raf = requestAnimationFrame(frame);
   }
 
+  function syncVideos() {
+    for (const v of document.querySelectorAll("video.demo")) {
+      if (reduce.matches) v.pause();
+      else v.play().catch(() => {});
+    }
+  }
+
   function start() {
+    syncVideos();
     cancelAnimationFrame(raf);
     frame(performance.now());
   }

@@ -7,7 +7,12 @@
         "label": "Releases",
         "url": "https://github.com/dinhanhtu/dotmatrix/releases"
       }
-    ]
+    ],
+    "media": {
+      "src": "/media/dotmatrix.mp4",
+      "poster": "/media/dotmatrix.png",
+      "alt": "dotmatrix cycling through aurora, ripple, rain and radar animations in a terminal"
+    }
   },
   {
     "name": "sleepcycle",
