@@ -1,0 +1,7 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ninosh-site",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "ninosh.us", "custom_domain": true }]
+}

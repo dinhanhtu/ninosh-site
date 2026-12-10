@@ -1,0 +1,41 @@
+[
+  {
+    "name": "dotmatrix",
+    "blurb": "Animated dot-matrix backdrops for the terminal, a modern take on cmatrix. Six slow animations cross-fade every 30 seconds. One C file per concern, no dependencies beyond libc and libm.",
+    "extra": [
+      {
+        "label": "Releases",
+        "url": "https://github.com/dinhanhtu/dotmatrix/releases"
+      }
+    ]
+  },
+  {
+    "name": "em-pi",
+    "blurb": "Spec-driven development skills for the Pi coding agent: intake, clarify, specify, plan, tasks, implement and review as one gated pipeline."
+  },
+  {
+    "name": "min",
+    "blurb": "Personal fork of the Min browser with a vim editing-mode indicator in the toolbar, a sliding auto-hide toolbar and notification persistence. Work lives on the master branch.",
+    "url": "https://github.com/dinhanhtu/min/tree/master"
+  },
+  {
+    "name": "scriptures",
+    "blurb": "Online Vietnamese prayer book: the Novena to Our Lady of Perpetual Help and the Rosary seasons, with Vietnamese text-to-speech. Next.js.",
+    "extra": [
+      {
+        "label": "Live",
+        "url": "https://scriptures.ninosh.us"
+      }
+    ]
+  },
+  {
+    "name": "family-tree",
+    "blurb": "Gia Phả Số: a full-stack app to build and explore family trees with an interactive zoomable view, member management, JWT login and SVG/PNG export.",
+    "extra": [
+      {
+        "label": "Live",
+        "url": "https://family-tree.ninosh.us"
+      }
+    ]
+  }
+]

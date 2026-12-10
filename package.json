@@ -1,0 +1,14 @@
+{
+  "name": "ninosh-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "gh repo list dinhanhtu --visibility public --limit 100 --json name,description,primaryLanguage,pushedAt,isFork,isArchived,homepageUrl,url > data/repos.json",
+    "build": "node build.mjs",
+    "dev": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.172.1"
+  }
+}
