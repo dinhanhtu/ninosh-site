@@ -19,10 +19,13 @@ const links = (r) =>
     .join("");
 
 const media = (m) =>
-  m
-    ? `
+  !m
+    ? ""
+    : /\.(mp4|webm)$/.test(m.src)
+      ? `
         <video class="demo" src="${esc(m.src)}" poster="${esc(m.poster)}" aria-label="${esc(m.alt)}" autoplay loop muted playsinline preload="metadata"></video>`
-    : "";
+      : `
+        <img class="demo" src="${esc(m.src)}" alt="${esc(m.alt)}" width="444" height="304" loading="lazy">`;
 
 const card = (r) => `
       <article class="card">${media(r.media)}

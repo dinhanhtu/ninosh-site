@@ -63,6 +63,10 @@
   },
   {
     "name": "raspberry-pi-3b",
-    "blurb": "Flash a Raspberry Pi 3B into a network music box: DLNA, MPD and Samba set up by one script, plus a small web dashboard for status, library, playback, volume, Bluetooth and Wi-Fi. Noncommercial license."
+    "blurb": "Flash a Raspberry Pi 3B into a network music box: DLNA, MPD and Samba set up by one script, plus a small web dashboard for status, library, playback, volume, Bluetooth and Wi-Fi. Noncommercial license.",
+    "media": {
+      "src": "/media/raspberry-pi-3b.webp",
+      "alt": "The Pi dashboard System tab with host status, memory and disk usage, and the media library and service states (sample data)"
+    }
   }
 ]
