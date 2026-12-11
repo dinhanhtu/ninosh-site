@@ -26,11 +26,19 @@
         "label": "Web app",
         "url": "https://sleep.ninosh.us"
       }
-    ]
+    ],
+    "media": {
+      "src": "/media/sleepcycle.webp",
+      "alt": "Sleep wheel bedtimes table: bed times from now through the evening with the wake-up time after each 90-minute cycle, x5 highlighted"
+    }
   },
   {
     "name": "em-pi",
-    "blurb": "Spec-driven development skills for the Pi coding agent: intake, clarify, specify, plan, tasks, implement and review as one gated pipeline."
+    "blurb": "Spec-driven development skills for the Pi coding agent: intake, clarify, specify, plan, tasks, implement and review as one gated pipeline.",
+    "media": {
+      "src": "/media/em-pi.webp",
+      "alt": "em-pi mobile dashboard showing an agent pane with its transcript of edits and tests, quick action chips and a message box"
+    }
   },
   {
     "name": "min",
@@ -45,7 +53,11 @@
         "label": "Live",
         "url": "https://scriptures.ninosh.us"
       }
-    ]
+    ],
+    "media": {
+      "src": "/media/scriptures.webp",
+      "alt": "Sách Kinh home page: the Novena to Our Lady of Perpetual Help and the Rosary seasons with the weekly novena list"
+    }
   },
   {
     "name": "family-tree",
@@ -55,7 +67,11 @@
         "label": "Live",
         "url": "https://family-tree.ninosh.us"
       }
-    ]
+    ],
+    "media": {
+      "src": "/media/family-tree.webp",
+      "alt": "Gia Phả landing page for a family tree with sign-in, member management, tree view, connections and privacy features"
+    }
   },
   {
     "name": "DeepFilterNet",
