@@ -56,5 +56,13 @@
         "url": "https://family-tree.ninosh.us"
       }
     ]
+  },
+  {
+    "name": "DeepFilterNet",
+    "blurb": "Fork of the DeepFilterNet speech-enhancement framework (noise suppression for 48 kHz audio) with a modernized toolchain: Rust MSRV 1.91, Python 3.10+, tract 0.23, rubato 5.1, pyo3 0.30 and refreshed CI."
+  },
+  {
+    "name": "raspberry-pi-3b",
+    "blurb": "Flash a Raspberry Pi 3B into a network music box: DLNA, MPD and Samba set up by one script, plus a small web dashboard for status, library, playback, volume, Bluetooth and Wi-Fi. Noncommercial license."
   }
 ]
