@@ -33,8 +33,13 @@
 
   function syncVideos() {
     for (const v of document.querySelectorAll("video.demo")) {
-      if (reduce.matches) v.pause();
-      else v.play().catch(() => {});
+      if (reduce.matches) {
+        v.removeAttribute("autoplay");
+        v.pause();
+      } else {
+        v.setAttribute("autoplay", "");
+        v.play().catch(() => {});
+      }
     }
   }
 

@@ -1,7 +1,7 @@
 [
   {
     "name": "dotmatrix",
-    "blurb": "Animated dot-matrix backdrops for the terminal, a modern take on cmatrix. Six slow animations cross-fade every 30 seconds. One C file per concern, no dependencies beyond libc and libm.",
+    "blurb": "Animated dot-matrix backdrops for the terminal, a modern take on cmatrix — and the shader behind my NixOS login, lock and tmux screens. Six slow animations cross-fade every 30 seconds. One C file per concern, no dependencies beyond libc and libm.",
     "extra": [
       {
         "label": "Releases",
@@ -11,7 +11,7 @@
     "media": {
       "src": "/media/dotmatrix.mp4",
       "poster": "/media/dotmatrix.png",
-      "alt": "dotmatrix cycling through aurora, ripple, rain and radar animations in a terminal"
+      "alt": "dotmatrix applied on this PC: the quickshell lock screen shader with keystroke rings cross-fading styles, followed by dotmatrix running as the tmux lock screen"
     }
   },
   {
