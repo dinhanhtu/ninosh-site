@@ -84,5 +84,9 @@
       "src": "/media/raspberry-pi-3b.webp",
       "alt": "The Pi dashboard System tab with host status, memory and disk usage, and the media library and service states (sample data)"
     }
+  },
+  {
+    "name": "wording-assistant",
+    "blurb": "Inline wording checker, one-click rewrite, Reply drafting and Translate for selected text, in any page. Runs as a Firefox/Chromium extension, a Min userscript and an Android WebView script, with your own OpenAI-compatible model or a local OAuth gateway."
   }
 ]
