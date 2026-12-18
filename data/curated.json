@@ -87,6 +87,10 @@
   },
   {
     "name": "wording-assistant",
-    "blurb": "Inline wording checker, one-click rewrite, Reply drafting and Translate for selected text, in any page. Runs as a Firefox/Chromium extension, a Min userscript and an Android WebView script, with your own OpenAI-compatible model or a local OAuth gateway."
+    "blurb": "Inline wording checker, one-click rewrite, Reply drafting and Translate for selected text, in any page. Runs as a Firefox/Chromium extension, a Min userscript and an Android WebView script, with your own OpenAI-compatible model or a local OAuth gateway.",
+    "media": {
+      "src": "/media/wording-assistant.webp",
+      "alt": "A French paragraph selected on a page with the Translate card open under it, showing the original and its Vietnamese translation with Learn, Copy and Dismiss buttons (sample text)"
+    }
   }
 ]
