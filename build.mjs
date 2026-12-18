@@ -29,7 +29,7 @@ const media = (m) =>
 
 const card = (r) => `
       <article class="card">${media(r.media)}
-        <h3><a href="${esc(r.url)}">${esc(r.name)}</a></h3>
+        <h3><a href="${esc(r.url)}">${esc(r.title ?? r.name)}</a></h3>
         <p>${esc(r.blurb)}</p>
         <footer><span class="lang">${esc(r.primaryLanguage?.name ?? "")}</span><span class="links">${links(r)}</span></footer>
       </article>`;

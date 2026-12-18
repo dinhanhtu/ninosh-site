@@ -92,5 +92,20 @@
       "src": "/media/wording-assistant.webp",
       "alt": "A French paragraph selected on a page with the Translate card open under it, showing the original and its Vietnamese translation with Learn, Copy and Dismiss buttons (sample text)"
     }
+  },
+  {
+    "name": "centuryplay",
+    "blurb": "Stream Android system audio to AirPlay 1 and AirPlay 2 speakers — multi-room, lossless ALAC, hardware volume control, and a live level meter in a floating window and on the HyperOS Super Island.",
+    "extra": [
+      {
+        "label": "Releases",
+        "url": "https://github.com/dinhanhtu/centuryplay/releases"
+      }
+    ],
+    "media": {
+      "src": "/media/spacebeamplay.webp",
+      "alt": "SpaceBeamPlay Android app on a dark neon theme: the speaker list, a stream playing with a stereo level meter, and the settings screen (other people's device names blurred)"
+    },
+    "title": "SpaceBeamPlay"
   }
 ]
