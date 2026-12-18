@@ -103,8 +103,9 @@
       }
     ],
     "media": {
-      "src": "/media/spacebeamplay.webp",
-      "alt": "SpaceBeamPlay Android app on a dark neon theme: the speaker list, a stream playing with a stereo level meter, and the settings screen (other people's device names blurred)"
+      "src": "/media/spacebeamplay.mp4",
+      "poster": "/media/spacebeamplay-poster.webp",
+      "alt": "SpaceBeamPlay Android app on a dark neon theme: a stream playing with a stereo level meter and the volume slider moving, beside the speaker list and the settings screen (other people's device names and the playing track blurred)"
     },
     "title": "SpaceBeamPlay"
   }
