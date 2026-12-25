@@ -94,12 +94,12 @@
     }
   },
   {
-    "name": "centuryplay",
+    "name": "SpaceBeamPlay",
     "blurb": "Stream Android system audio to AirPlay 1 and AirPlay 2 speakers — multi-room, lossless ALAC, hardware volume control, and a live level meter in a floating window and on the HyperOS Super Island.",
     "extra": [
       {
         "label": "Releases",
-        "url": "https://github.com/dinhanhtu/centuryplay/releases"
+        "url": "https://github.com/dinhanhtu/SpaceBeamPlay/releases"
       }
     ],
     "media": {
