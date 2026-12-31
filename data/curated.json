@@ -16,6 +16,7 @@
   },
   {
     "name": "loupe",
+    "extra": [{"label": "APK", "url": "https://github.com/dinhanhtu/loupe/releases/latest/download/loupe.apk"}],
     "blurb": "A floating magnifying glass for Android that sits over any app: a glass pill lens with live 1.5x to 4x zoom that shrinks to a small bubble when you don't need it. The iOS build magnifies photos and the live camera.",
     "media": {
       "src": "/media/loupe.webp",
