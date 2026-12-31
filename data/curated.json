@@ -15,6 +15,14 @@
     }
   },
   {
+    "name": "loupe",
+    "blurb": "A floating magnifying glass for Android that sits over any app: a glass pill lens with live 1.5x to 4x zoom that shrinks to a small bubble when you don't need it. The iOS build magnifies photos and the live camera.",
+    "media": {
+      "src": "/media/loupe.webp",
+      "alt": "Loupe's glass pill lens magnifying a paragraph of small text on Android, with the zoom toolbar and aim ring below it"
+    }
+  },
+  {
     "name": "sleepcycle",
     "url": "https://github.com/dinhanhtu/sleepcycle",
     "primaryLanguage": {
